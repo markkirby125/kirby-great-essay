@@ -5,9 +5,10 @@
 - *Anatomy of a Great Essay: A Visual Guide to Expert Writing* (Writer Science)  
 - On-page AEO/GEO SOP: `kirby-aiseo-skill`  
 - Status Quo Inversion intro engine: `kirby-direct-response-copywriting` Module 7.1  
+- Nov 2026 Editorial Addenda (directional, single-source, unverified): Kasra Dash (`G7BD0srpnlE`, `pySFRAi6RIM`, `I26NAT6T6Gs`, `-KXTD5XEN34`, `HfRNZZIlZ6w`), Koray Tuğberk GÜBÜR (`Af9rvlVPQCQ`), and Brian Dean (`OkqtB_oge9U`).
 **Status:** Approved portable SOP.  
 **Target Scope:** High-Impact Editorial Essays, Technical Thought Leadership, and Authoritative Commercial / Informational Digital Assets  
-**Related:** Sitewide AEO/GEO protocol is `kirby-aiseo-skill`. Sales copy / VSL is `kirby-direct-response-copywriting`. Developer-platform entity graphs are `kirby-technical-aeo`.  
+**Related:** Sitewide AEO/GEO protocol is [`kirby-aiseo-skill`](../../kirby-aiseo-skill/SKILL.md). Sales copy / VSL is [`kirby-direct-response-copywriting`](../../kirby-direct-response-copywriting/SKILL.md). Developer-platform entity graphs are [`kirby-technical-aeo`](../../kirby-technical-aeo/SKILL.md). Entity boundaries, `QDP/QDH/QDS` topical maps, and 1-sentence contextual buyer bridges live in [`kirby-source-context-topical-architect`](../../kirby-source-context-topical-architect/SKILL.md); visual standalone HTML study pages live in [`kirby-gemini-interactive-study-pages`](../../kirby-gemini-interactive-study-pages/SKILL.md).  
 
 > **TL;DR:** This SOP establishes the editorial framework for producing authoritative, high-retention essays optimised for both human cognition and AI Answer Engines (AEO/GEO). It sets a 7-module editorial protocol: an author-credibility gate, problem inversion, a default (not mandatory) 3-layer section shape for RAG chunking, empirical verification and final syntax audits, to earn generative AI citations and reader dwell time on merit.
 
@@ -331,6 +332,7 @@ A: The 30% Front-Loading Law dictates that AI engines extract the vast majority 
     [ ] Where the essay makes first-hand claims: an original screenshot, dataset or demo, and a true visible line stating the author's own work. An essay with no first-hand claims is exempt (do not manufacture either).
     [ ] 6 LLM Extraction Rules verified (verbatim entities, zero invention, `When [Competitor] Is Still the Better Choice` concession where comparisons appear, depth >= cited fan-out sources, plain SVO prose).
     [ ] Commercial-adjacent guides only: at most one contextualized 4-Slot Brand Proof Passage ([BRAND NAME] + [SPECIFIC PROOF] + [THE SERVICE] + [WHY IT MATTERS]) with real dated numbers; pure editorial essays exempt.
+    [ ] Commercial-adjacent guides only (Section 7): 3-Question Publishing Filter, 4-Question Focus Audit, and Wanted/Unwanted Entity Boundaries passed; search-facing guides apply blog-post checklist + factual/UGC separation.
 
 [ ] 7. FINAL VERIFICATION GATES
     [ ] Passed Gate 1: The Skim Test.
@@ -340,3 +342,10 @@ A: The 30% Front-Loading Law dictates that AI engines extract the vast majority 
     [ ] Passed Gate 5: Empirical Anchor & Front-Loading Audit.
 ================================================================================
 ```
+
+---
+
+## 7. Nov 2026 Kasra Dash, Koray & Brian Dean Editorial Addenda *(Directional, Single-Source, Unverified)*
+- **Step 1.0B Pre-Flight Existence & Focus Gate (Commercial-Adjacent Guides):** While Step 1.0 screens all essays for topical drift, before drafting any commercial-adjacent essay or guide also pass the 3-Question Publishing Filter (*"Would this essay exist without search engines?"* — Video 05 `G7BD0srpnlE`, paired with [`kirby-aiseo-skill`](../../kirby-aiseo-skill/SKILL.md) Module 2 §2.51 & Module 20 `publish-gate.md`) and verify Wanted/Unwanted Entity Boundaries (`§1.2`) + the 4-Question Page-Focus Audit (`§1.3`) in [`kirby-source-context-topical-architect`](../../kirby-source-context-topical-architect/SKILL.md) (`qPQ9mnLeoJY`, `pySFRAi6RIM`, `I26NAT6T6Gs`, `-KXTD5XEN34`).
+- **Search-Facing Blog Guide Subset (`kirby-text-first-cro` §21.2 / `kirby-aiseo-skill` §2.32E):** On search-facing blog guides (consult [`kirby-text-first-cro`](../../kirby-text-first-cro/SKILL.md) §21.2 for the full 10-point blueprint), apply these priority elements: verifiable **Author + Qualified Reviewer** dual profiles strictly on YMYL/regulated topics under `[R]` clearance where a genuinely qualified reviewer exists (`HfRNZZIlZ6w`; [`kirby-practitioner-insight-engine`](../../kirby-practitioner-insight-engine/SKILL.md) — never fabricate reviewers), visible `Published / Updated` timestamps, direct answer / price-range in opening lines (zero 400-word background preambles), a **4-Bullet Key Takeaways** top summary box, inline contextual CTA links beside comparison tables, and `1`-sentence contextual in-body buyer-journey bridges ([`kirby-source-context-topical-architect`](../../kirby-source-context-topical-architect/SKILL.md) Module 3) instead of `20`-link footers.
+- **First-2% Answer/Verdict Line, Factual-Triple Container Separation & Experience Qualifiers (`OkqtB_oge9U`, `Af9rvlVPQCQ`):** Apply the opening `2%` token principle to the core answer/verdict line only (or on standalone free utility/definition pages), preserving the 5-step Status Quo Inversion intro and top-30% Point placement on narrative essays; keep factual [`kirby-aiseo-skill`](../../kirby-aiseo-skill/SKILL.md) Module 2 §2.51 **Koray 3-Form Factual Triple** / SSOT specification tables separate from opinionated UGC/commentary blocks (**Aggregated Language Modality Scoring**), and embed authentic **"Experience-Layered-On-Top"** qualifiers (`"this broke in practice"`, `"here's when I wouldn't use this"` — real practitioner evidence only via [`kirby-practitioner-insight-engine`](../../kirby-practitioner-insight-engine/SKILL.md)). Interactive visual HTML study companion pages route to [`kirby-gemini-interactive-study-pages`](../../kirby-gemini-interactive-study-pages/SKILL.md).
